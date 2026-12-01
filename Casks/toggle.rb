@@ -13,9 +13,12 @@ cask "toggle" do
   app "TØGGLE.app"
 
   # Not notarized (ad-hoc signed): clear the download quarantine so it opens.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/TØGGLE.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/TØGGLE.app"],
+        writable_paths: ["TØGGLE.app"],
+        writable_base:  :appdir,
+        must_succeed:   false
   end
 
   uninstall quit: "io.toggle.menu"
