@@ -1,6 +1,6 @@
 cask "toggle" do
-  version "0.1.0"
-  sha256 "1d2be8bf2ca244fd531a926cbb4894dfda95f040a79be562dd4b8e2f5255d8f1"
+  version "0.2.0"
+  sha256 "4a2f89717de8dda6dc209c78665b659ad2eaa16e31d98b1fcca286419871cfd2"
 
   url "https://github.com/ASCtheone/toggle/releases/download/v#{version}/TOGGLE-#{version}.zip"
   name "TØGGLE"
