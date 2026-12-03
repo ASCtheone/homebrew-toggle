@@ -2,10 +2,10 @@ cask "toggle" do
   version "0.2.0"
   sha256 "4a2f89717de8dda6dc209c78665b659ad2eaa16e31d98b1fcca286419871cfd2"
 
-  url "https://github.com/ASCtheone/toggle/releases/download/v#{version}/TOGGLE-#{version}.zip"
+  url "https://github.com/ASCtheone/toggle-releases/releases/download/v#{version}/TOGGLE-#{version}.zip"
   name "TØGGLE"
   desc "Menu-bar companion for the TØGGLE Bluetooth keyboard/mouse switch"
-  homepage "https://github.com/ASCtheone/toggle"
+  homepage "https://github.com/ASCtheone/toggle-releases"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
